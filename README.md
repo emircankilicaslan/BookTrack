@@ -176,7 +176,7 @@ Geliştirme ortamında JWT anahtarı `appsettings.Development.json` içindeki ya
 Örnek kitap ve ödünç kayıtlarıyla denemek için uygulama çalışırken: `ADMIN_USERNAME=... ADMIN_PASSWORD=... node scripts/demo-verisi.mjs` (Node 18+; yönetici bilgileri yukarıda verdikleriniz; ISBN'ler örnek değerlerdir).
 
 ```bash
-dotnet test LibraryApp/LibraryApp.sln   # 181 test (SQL Server testleri BOOKTRACK_TEST_SQL tanımlı değilse atlanır)
+dotnet test LibraryApp/LibraryApp.sln   # 184 test (SQL Server testleri BOOKTRACK_TEST_SQL tanımlı değilse atlanır)
 ```
 **Resmi tatiller** `appsettings.json` içindeki `Library:Holidays` listesinden okunur (yyyy-MM-dd); 2026 tatilleri tanımlıdır. Listede olmayan bir yıl için tatiller iş günü sayılır, bu yüzden her yıl başında güncelleyin.
 
